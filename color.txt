@@ -1,0 +1,41 @@
+
+# ==========================================
+# CONFIGURACION DE LA PAGINA DE LA PARROQUIA
+# ==========================================
+#
+# COLORES DE LA PAGINA:
+# 1 = VERDE
+# 2 = MORADO
+# 3 = BLANCO
+# 4 = ROJO
+# 5 = ROSA
+#
+# CORONA DE ADVIENTO:
+# 0 = OCULTAR LA CORONA
+# 1 = MOSTRAR LA CORONA
+#
+# VELAS ENCENDIDAS:
+# 0 = TODAS APAGADAS
+# 1 = ESPERANZA (1ª vela morada)
+# 2 = ESPERANZA + CONVERSION Y PAZ
+# 3 = LAS DOS MORADAS + ALEGRIA (rosa)
+# 4 = LAS CUATRO VELAS: ESPERANZA,
+#     CONVERSION Y PAZ, ALEGRIA Y AMOR
+#
+# ORDEN DE LAS VELAS:
+# 1ª MORADA: ESPERANZA
+# 2ª MORADA: CONVERSION Y PAZ
+# 3ª ROSA: ALEGRIA
+# 4ª MORADA: AMOR
+#
+# CAMBIA SOLO LOS NUMEROS DE ABAJO.
+# LAS LINEAS QUE EMPIEZAN POR # SON
+# EXPLICACIONES Y NO SE LEEN COMO CODIGO.
+#
+# ==========================================
+# CONFIGURACION ACTUAL:
+# ==========================================
+
+COLOR=2
+CORONA=1
+VELAS=0
