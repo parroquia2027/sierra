@@ -61,7 +61,7 @@ CORONA DE ADVIENTO:
 
 1 = Visible
 
-CORONA=0
+CORONA=1
 
 VELAS ENCENDIDAS:
 
@@ -75,7 +75,7 @@ VELAS ENCENDIDAS:
 
 4 = Las cuatro
 
-VELAS=0
+VELAS=1
 
 =================================
 
@@ -105,7 +105,7 @@ FOTOGRAFIA
 
 10 = libre5.png
 
-FOTO=2
+FOTO=0
 
 =================================
 
@@ -113,7 +113,7 @@ TITULO Y SUBTITULO
 
 =================================
 
-TITULO=Avisos parroquia
+TITULO=Parroquia Sierra(Prádena ...)
 SUBTITULO=Adviento
 
 =================================
