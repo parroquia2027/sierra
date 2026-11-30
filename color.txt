@@ -35,7 +35,95 @@
 # ==========================================
 # CONFIGURACION ACTUAL:
 # ==========================================
+=================================
 
-COLOR=2
-CORONA=1
-VELAS=1
+CONFIGURACION DE LA PAGINA
+
+=================================
+
+COLORES:
+
+1 = Verde
+
+2 = Morado
+
+3 = Blanco / Gris
+
+4 = Rojo
+
+5 = Rosa
+
+COLOR=1
+
+CORONA DE ADVIENTO:
+
+0 = Oculta
+
+1 = Visible
+
+CORONA=0
+
+VELAS ENCENDIDAS:
+
+0 = Ninguna
+
+1 = Primera
+
+2 = Dos primeras
+
+3 = Tres primeras
+
+4 = Las cuatro
+
+VELAS=0
+
+=================================
+
+FOTOGRAFIA
+
+=================================
+
+0 = Ninguna
+
+1 = paloma.png
+
+2 = estrella.png
+
+3 = resucitado.png
+
+4 = virgen.png
+
+5 = cruz.png
+
+6 = vela1.png
+
+7 = vela2.png
+
+8 = vela3.png
+
+9 = vela4.png
+
+10 = libre5.png
+
+FOTO=1
+
+=================================
+
+TITULO Y SUBTITULO
+
+=================================
+
+TITULO=Avisos parroquia
+SUBTITULO=Prádena
+
+=================================
+
+TITULOS DE LAS CINCO SECCIONES
+
+=================================
+
+SECCION1=Horarios, misa
+SECCION2=Lecturas
+SECCION3=Aviso uno
+SECCION4=Aviso dos
+SECCION5=Aviso tres
