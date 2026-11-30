@@ -77,33 +77,33 @@ VELAS ENCENDIDAS:
 
 VELAS=1
 
-=================================
 
-FOTOGRAFIA
-
-=================================
-
-0 = Ninguna
-
-1 = paloma.png
-
-2 = estrella.png
-
-3 = resucitado.png
-
-4 = virgen.png
-
-5 = cruz.png
-
-6 = vela1.png
-
-7 = vela2.png
-
-8 = vela3.png
-
-9 = vela4.png
-
-10 = libre5.png
+# =================================
+# FOTOGRAFIA
+# =================================
+# 0 = Ninguna
+# 1 = paloma.png
+# 2 = estrella.png
+# 3 = resucitado.png
+# 4 = virgen.png
+# 5 = cruz.png
+# 6 = vela1.png Asunción
+# 7 = vela2.png divina misericordia
+# 8 = vela3.png sagrado corazón
+# 9 = vela4.png adoración Reyes
+# 10 = libre5.png anunciación
+# 11 = libre6.png
+# 12 = libre7.png
+# 13 = libre8.png
+# 14 = libre9.png
+# 15 = libre10.png
+# 16 = libre11.png
+# 17 = libre12.png
+# 18 = libre13.png
+# 19 = libre14.png
+# 20 = libre15.png
+# 21 = libre16.png
+# 22 = nacimiento.png
 
 FOTO=0
 
