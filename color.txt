@@ -6,7 +6,7 @@
 # COLORES DE LA PAGINA:
 # 1 = VERDE
 # 2 = MORADO
-# 3 = BLANCO
+# 3 = amarillo
 # 4 = ROJO
 # 5 = ROSA
 #
@@ -47,7 +47,7 @@ COLORES:
 
 2 = Morado
 
-3 = Blanco / Gris
+3 = Amarillo
 
 4 = Rojo
 
