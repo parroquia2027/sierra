@@ -122,8 +122,8 @@ TITULOS DE LAS CINCO SECCIONES
 
 =================================
 
-SECCION1=Horarios, misa
-SECCION2=Lecturas
-SECCION3=Aviso uno
-SECCION4=Aviso dos
-SECCION5=Aviso tres
+SECCION1=Avisos
+SECCION2=Horarios
+SECCION3=lecturas
+SECCION4=--
+SECCION5=--
