@@ -72,6 +72,7 @@ CONFIGURACION DE LA PAGINA
 # todos-los-santos.png
 # 30 DE NOVIEMBRE - San Andrés
 # san-andres.png
+#3 dic fjavier.png
 # 8 DE DICIEMBRE - Inmaculada Concepción
 # inmaculada.png
 # 25 DE DICIEMBRE - Nacimiento del Señor
