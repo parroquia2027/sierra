@@ -27,6 +27,7 @@ CONFIGURACION DE LA PAGINA
 #6 de febrero pablo_miki_y_compañeros.png
 #11 de febrero virgen_de_lourdes.png
 #22 de febrero catedra_de_san_pedro.png
+#23 de febrero san_policarpo.png
 # 19 DE MARZO - San José
 # san-jose.png
 # 25 DE MARZO - Anunciación del Señor
@@ -161,7 +162,7 @@ COLOR_DIA_19-02=1
 COLOR_DIA_20-02=1
 COLOR_DIA_21-02=1
 COLOR_DIA_22-02=3
-COLOR_DIA_23-02=1
+COLOR_DIA_23-02=3
 COLOR_DIA_24-02=1
 COLOR_DIA_25-02=1
 COLOR_DIA_26-02=1
