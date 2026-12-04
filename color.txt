@@ -24,6 +24,7 @@ CONFIGURACION DE LA PAGINA
 # 2 DE FEBRERO - Presentación del Señor
 # presentacion-del-senor.png
 #5 de febrero santa_agueda.png
+#6 de febrero pablo_miki_y_compañeros.png
 # 19 DE MARZO - San José
 # san-jose.png
 # 25 DE MARZO - Anunciación del Señor
@@ -141,7 +142,7 @@ COLOR_DIA_02-02=3
 COLOR_DIA_03-02=1
 COLOR_DIA_04-02=1
 COLOR_DIA_05-02=4
-COLOR_DIA_06-02=1
+COLOR_DIA_06-02=4
 COLOR_DIA_07-02=1
 COLOR_DIA_08-02=1
 COLOR_DIA_09-02=1
