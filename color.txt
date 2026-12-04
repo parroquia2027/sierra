@@ -85,14 +85,18 @@ CONFIGURACION DE LA PAGINA
 # 30 DE NOVIEMBRE - San Andrés
 # san-andres.png
 #3 dic fjavier.png
+#7 de diciembre san_ambrosio.png
 # 8 DE DICIEMBRE - Inmaculada Concepción
 # inmaculada.png
+#12 de diciembre Virgen_de_Guadalupe.png
+#14 de diciembre san_juan_de_la_cruz.png
 # 25 DE DICIEMBRE - Nacimiento del Señor
 # nacimiento.png
 # 26 DE DICIEMBRE - San Esteban
 # san-esteban.png
-# 27 DE DICIEMBRE - San Juan Evangelista
+# 27 DE DICIEMBRE sagrada_familia.png - San Juan Evangelista
 # san-juan-evangelista.png
+#28 de diciembre santos_inocentes.png
 
 # NO TOCAR EL LISTADO DE FOTOGRAFÍAS
 # ========================================
@@ -470,14 +474,14 @@ COLOR_DIA_03-12=3
 COLOR_DIA_04-12=2
 COLOR_DIA_05-12=2
 COLOR_DIA_06-12=2
-COLOR_DIA_07-12=2
+COLOR_DIA_07-12=3
 COLOR_DIA_08-12=3
 COLOR_DIA_09-12=2
 COLOR_DIA_10-12=2
 COLOR_DIA_11-12=2
-COLOR_DIA_12-12=2
+COLOR_DIA_12-12=3
 COLOR_DIA_13-12=5
-COLOR_DIA_14-12=2
+COLOR_DIA_14-12=3
 COLOR_DIA_15-12=2
 COLOR_DIA_16-12=2
 COLOR_DIA_17-12=2
