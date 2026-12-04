@@ -10,8 +10,10 @@ CONFIGURACION DE LA PAGINA
 
 # 1 DE ENERO - Santa María, Madre de Dios
 # santa-maria-madre-de-dios.png
+#2 de enero basilio_Magno_Gregorio_nacianceno.png
 # 6 DE ENERO - Epifanía del Señor
 # reyes.png
+#10 de enero bautismo.png
 #y 20 de enero. San_Sebastian.png
 #21 de enero Santa_Ines.png
 #22 de enero. San_Vicente.png
