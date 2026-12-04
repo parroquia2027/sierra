@@ -495,11 +495,11 @@ COLOR_DIA_31-12=3
 # TITULO Y SUBTITULO
 # ========================================
 TITULO= Parroquia Sierra(Prádena...)
-SUBTITULO=Adviento
+SUBTITULO=Adviento I
 
 # FOTO: 0 ninguna, 1 paloma, 2 estrella, 3 resucitado,
 # 4 virgen, 5 cruz, 6 vela1, 7 vela2, 8 vela3, 9 vela4
-FOTO=2
+FOTO=0
 
 # CORONA: 0 no mostrar, 1 mostrar
 CORONA=1
