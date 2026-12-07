@@ -105,7 +105,7 @@ CONFIGURACION DE LA PAGINA
 
 # ========================================
 # COLOR DE CADA DÍA DEL AÑO
-# 1=verde, 2=morado, 3=amarillo, 4=rojo, 5=rosa
+# 1=verde, 2=morado, 3=amarillo, 4=rojo, 5=rosa,6= Blanco
 # Cambia el número que quieras en cada fecha.
 # Formato: COLOR_DIA_DD-MM=número
 # ========================================
