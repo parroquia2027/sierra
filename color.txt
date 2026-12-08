@@ -18,13 +18,11 @@ CONFIGURACION DE LA PAGINA
 
 
 
-# 2 DE FEBRERO - Presentación del Señor
-# presentacion-del-senor.png
-#5 de febrero santa_agueda.png
-#6 de febrero pablo_miki_y_compañeros.png
-#11 de febrero virgen_de_lourdes.png
-#22 de febrero catedra_de_san_pedro.png
-#23 de febrero san_policarpo.png
+
+
+
+
+
 # 19 DE MARZO - San José
 # san-jose.png
 # 25 DE MARZO - Anunciación del Señor
@@ -154,15 +152,20 @@ COLOR_DIA_31-01=1
 # FEBRERO
 COLOR_DIA_01-02=1
 COLOR_DIA_02-02=3
+# 2 DE FEBRERO - presentacion-del-senor.png
 COLOR_DIA_03-02=1
 COLOR_DIA_04-02=1
 COLOR_DIA_05-02=4
+#5 de febrero santa_agueda.png
 COLOR_DIA_06-02=4
+#6 de febrero pablo_miki_y_compañeros.png
 COLOR_DIA_07-02=1
 COLOR_DIA_08-02=1
 COLOR_DIA_09-02=1
 COLOR_DIA_10-02=2
+#ceniza.png
 COLOR_DIA_11-02=3
+#11 de febrero virgen_de_lourdes.png
 COLOR_DIA_12-02=2
 COLOR_DIA_13-02=2
 COLOR_DIA_14-02=2
@@ -174,7 +177,9 @@ COLOR_DIA_19-02=2
 COLOR_DIA_20-02=2
 COLOR_DIA_21-02=2
 COLOR_DIA_22-02=3
-COLOR_DIA_23-02=3
+#22 de febrero catedra_de_san_pedro.png
+COLOR_DIA_23-02=4
+#23 de febrero san_policarpo.png
 COLOR_DIA_24-02=2
 COLOR_DIA_25-02=2
 COLOR_DIA_26-02=2
