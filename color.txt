@@ -8,20 +8,15 @@ CONFIGURACION DE LA PAGINA
 # APARECEN AUTOMÁTICAMENTE EN SU DÍA.
 # ========================================
 
-# 1 DE ENERO - Santa María, Madre de Dios
-# santa-maria-madre-de-dios.png
-#2 de enero basilio_Magno_Gregorio_nacianceno.png
-# 6 DE ENERO - Epifanía del Señor
-# reyes.png
-#10 de enero bautismo.png
-#y 20 de enero. San_Sebastian.png
-#21 de enero Santa_Ines.png
-#22 de enero. San_Vicente.png
-#23 de enero San_Ildefonso.png
-# 25 DE ENERO - Conversión de San Pablo
-# conversion-san-pablo.png
-#26 de enero. Timoteo_Tito.png
-#28 de enero Tomas_Aquino.png
+
+
+
+
+
+
+
+
+
 
 # 2 DE FEBRERO - Presentación del Señor
 # presentacion-del-senor.png
@@ -114,15 +109,21 @@ CONFIGURACION DE LA PAGINA
 
 # ENERO
 COLOR_DIA_01-01=3
+# 1 DE ENERO - santa-maria-madre-de-dios.png
 COLOR_DIA_02-01=3
+#2 de enero basilio_Magno_Gregorio_nacianceno.png
 COLOR_DIA_03-01=3
 COLOR_DIA_04-01=3
 COLOR_DIA_05-01=3
 COLOR_DIA_06-01=3
+# 6 DE ENERO - Epifanía reyes.png
+
 COLOR_DIA_07-01=3
 COLOR_DIA_08-01=3
 COLOR_DIA_09-01=3
 COLOR_DIA_10-01=3
+#10 de enero bautismo.png
+
 COLOR_DIA_11-01=1
 COLOR_DIA_12-01=1
 COLOR_DIA_13-01=1
@@ -133,14 +134,21 @@ COLOR_DIA_17-01=1
 COLOR_DIA_18-01=1
 COLOR_DIA_19-01=1
 COLOR_DIA_20-01=4
+#y 20 de enero. San_Sebastian.png
 COLOR_DIA_21-01=4
+#21 de enero Santa_Ines.png
 COLOR_DIA_22-01=4
+#22 de enero. San_Vicente.png
 COLOR_DIA_23-01=3
+#23 de enero San_Ildefonso.png
 COLOR_DIA_24-01=1
 COLOR_DIA_25-01=3
+# 25 DE ENERO -# conversion-san-pablo.png
 COLOR_DIA_26-01=3
+#26 de enero. Timoteo_Tito.png
 COLOR_DIA_27-01=1
 COLOR_DIA_28-01=3
+#28 de enero Tomas_Aquino.png
 COLOR_DIA_29-01=1
 COLOR_DIA_30-01=1
 COLOR_DIA_31-01=1
