@@ -24,9 +24,8 @@ CONFIGURACION DE LA PAGINA
 
 
 # 19 DE MARZO - San José
-# san-jose.png
 # 25 DE MARZO - Anunciación del Señor
-# anunciacion.png
+
 # 3 DE MAYO - San Felipe y Santiago
 # san-felipe-y-santiago.png
 # 13 DE MAYO - Nuestra Señora de Fátima
@@ -206,13 +205,18 @@ COLOR_DIA_15-03=2
 COLOR_DIA_16-03=2
 COLOR_DIA_17-03=2
 COLOR_DIA_18-03=2
-COLOR_DIA_19-03=2
+COLOR_DIA_19-03=3
+
+# san-jose.png
+
 COLOR_DIA_20-03=2
 COLOR_DIA_21-03=2
 COLOR_DIA_22-03=2
 COLOR_DIA_23-03=2
 COLOR_DIA_24-03=2
-COLOR_DIA_25-03=2
+COLOR_DIA_25-03=3
+
+# anunciacion.png
 COLOR_DIA_26-03=1
 COLOR_DIA_27-03=1
 COLOR_DIA_28-03=1
