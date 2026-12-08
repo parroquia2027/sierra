@@ -8,24 +8,6 @@ CONFIGURACION DE LA PAGINA
 # APARECEN AUTOMÁTICAMENTE EN SU DÍA.
 # ========================================
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# 19 DE MARZO - San José
-# 25 DE MARZO - Anunciación del Señor
-
 # 3 DE MAYO - San Felipe y Santiago
 # san-felipe-y-santiago.png
 # 13 DE MAYO - Nuestra Señora de Fátima
