@@ -197,7 +197,7 @@ COLOR_DIA_05-03=2
 COLOR_DIA_06-03=2
 COLOR_DIA_07-03=2
 COLOR_DIA_08-03=3
-#san_juan_de_Dios
+#san_juan_de_Dios.png
 
 COLOR_DIA_09-03=3
 #santa_ Francisca_Romana.png
@@ -209,9 +209,9 @@ COLOR_DIA_14-03=2
 COLOR_DIA_15-03=2
 COLOR_DIA_16-03=2
 COLOR_DIA_17-03=3
-#san_patricio
+#san_patricio.png
 COLOR_DIA_18-03=3
-#san_ Cirilo_de_jerusalen
+#san_ Cirilo_de_jerusalen.png
 COLOR_DIA_19-03=3
 
 # san-jose.png
@@ -226,7 +226,8 @@ COLOR_DIA_25-03=3
 # anunciacion.png
 COLOR_DIA_26-03=1
 COLOR_DIA_27-03=1
-COLOR_DIA_28-03=1
+COLOR_DIA_28-03=3
+#resucitado.png
 COLOR_DIA_29-03=1
 COLOR_DIA_30-03=1
 COLOR_DIA_31-03=1
