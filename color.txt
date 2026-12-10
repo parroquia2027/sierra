@@ -72,6 +72,8 @@ FOTO_DIA_30-11=san-andres.png
 FOTO_DIA_03-12=fjavier.png
 FOTO_DIA_07-12=san_ambrosio.png
 FOTO_DIA_08-12=inmaculada.png
+FOTO_DIA_10-12=virgen_de_loreto.png
+
 FOTO_DIA_12-12=Virgen_de_Guadalupe.png
 FOTO_DIA_14-12=san_juan_de_la_cruz.png
 FOTO_DIA_25-12=nacimiento.png
