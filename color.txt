@@ -481,7 +481,7 @@ COLOR_DIA_31-12=3
 # TITULO Y SUBTITULO
 # ========================================
 TITULO= Parroquia Sierra(Prádena...)
-SUBTITULO=Adviento II
+SUBTITULO=Adviento III "GAUDETE"
 
 # FOTO: 0 ninguna, 1 paloma, 2 estrella, 3 resucitado,
 # 4 virgen, 5 cruz, 6 vela1, 7 vela2, 8 vela3, 9 vela4
@@ -491,7 +491,7 @@ FOTO=0
 CORONA=1
 
 # VELAS: de 0 a 4
-VELAS=2
+VELAS=3
 
 # NUMERO DE VENTANAS: de 1 a 15
 NUM_VENTANAS=5
