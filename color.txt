@@ -513,7 +513,7 @@ SECCION4=Santos y Festividades
 ARCHIVO4=aviso2.txt
 
 # VENTANA 5
-SECCION5=Aviso tres
+SECCION5=Nican Mopohua
 ARCHIVO5=aviso3.txt
 
 # VENTANA 6
