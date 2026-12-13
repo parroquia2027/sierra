@@ -510,11 +510,11 @@ ARCHIVO3=lecturas.txt
 
 # VENTANA 4
 SECCION4=Santos y Festividades
-ARCHIVO4=aviso2.txt
+ARCHIVO4=santos.txt
 
 # VENTANA 5
 SECCION5=g
-ARCHIVO5=yh.txt
+ARCHIVO5=v5.txt
 
 # VENTANA 6
 SECCION6=Noticias
@@ -525,4 +525,4 @@ SECCION7=Información
 ARCHIVO7=Informacion.txt
 
 SECCION8=Nican Mopohua
-ARCHIVO8=aviso3.txt
+ARCHIVO8=nican_mopohua.txt
