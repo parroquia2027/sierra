@@ -494,7 +494,7 @@ CORONA=1
 VELAS=3
 
 # NUMERO DE VENTANAS: de 1 a 15
-NUM_VENTANAS=5
+NUM_VENTANAS=4
 
 # VENTANA 1
 SECCION1=Avisos
@@ -513,8 +513,8 @@ SECCION4=Santos y Festividades
 ARCHIVO4=aviso2.txt
 
 # VENTANA 5
-SECCION5=Nican Mopohua
-ARCHIVO5=aviso3.txt
+SECCION5=g
+ARCHIVO5=yh.txt
 
 # VENTANA 6
 SECCION6=Noticias
@@ -524,5 +524,5 @@ ARCHIVO6=noticias.txt
 SECCION7=Información
 ARCHIVO7=Informacion.txt
 
-SECCION8=pi
-ARCHIVO8=yh.txt
+SECCION8=Nican Mopohua
+ARCHIVO8=aviso3.txt
