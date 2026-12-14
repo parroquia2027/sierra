@@ -56,6 +56,8 @@ FOTO_DIA_25-07=santiago-apostol.png
 FOTO_DIA_26-07=san-joaquin-y-santa-ana.png
 FOTO_DIA_06-08=transfiguracion.png
 FOTO_DIA_15-08=asuncion.png
+FOTO_DIA_22-08=Virgen_de_Guadalupe.png
+
 FOTO_DIA_24-08=san-bartolome.png
 FOTO_DIA_08-09=natividad-virgen-maria.png
 FOTO_DIA_14-09=santa-cruz.png
