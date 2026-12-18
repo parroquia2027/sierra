@@ -17,6 +17,7 @@ FOTO_DIA_09-01=san_eulogio_de_cordoba.png
 
 
 FOTO_DIA_10-01=bautismo.png
+FOTO_DIA_13-01=san_ Hilario_de_poitiers.png
 FOTO_DIA_20-01=San_Sebastian.png
 FOTO_DIA_21-01=Santa_Ines.png
 FOTO_DIA_22-01=San_Vicente.png
