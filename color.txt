@@ -23,6 +23,9 @@ FOTO_DIA_22-01=San_Vicente.png
 FOTO_DIA_23-01=San_Ildefonso.png
 FOTO_DIA_25-01=conversion-san-pablo.png
 FOTO_DIA_26-01=Timoteo_Tito.png
+
+FOTO_DIA_27-01=Santa_ Angela_de_merici.png
+
 FOTO_DIA_28-01=Tomas_Aquino.png
 FOTO_DIA_02-02=presentacion-del-senor.png
 FOTO_DIA_05-02=santa_agueda.png
