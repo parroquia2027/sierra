@@ -13,9 +13,6 @@ FOTO_DIA_02-01=basilio_Magno_Gregorio_nacianceno.png
 FOTO_DIA_06-01=reyes.png
 FOTO_DIA_07-01=raimundo_de_peñafort.png
 FOTO_DIA_09-01=san_eulogio_de_cordoba.png
-
-
-
 FOTO_DIA_10-01=bautismo.png
 FOTO_DIA_13-01=san_ Hilario_de_poitiers.png
 FOTO_DIA_20-01=San_Sebastian.png
@@ -24,9 +21,7 @@ FOTO_DIA_22-01=San_Vicente.png
 FOTO_DIA_23-01=San_Ildefonso.png
 FOTO_DIA_25-01=conversion-san-pablo.png
 FOTO_DIA_26-01=Timoteo_Tito.png
-
 FOTO_DIA_27-01=Santa_ Angela_de_merici.png
-
 FOTO_DIA_28-01=Tomas_Aquino.png
 FOTO_DIA_02-02=presentacion-del-senor.png
 FOTO_DIA_05-02=santa_agueda.png
