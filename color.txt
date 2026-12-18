@@ -24,6 +24,9 @@ FOTO_DIA_26-01=Timoteo_Tito.png
 FOTO_DIA_27-01=Santa_Angela_de_merici.png
 FOTO_DIA_28-01=Tomas_Aquino.png
 FOTO_DIA_02-02=presentacion-del-senor.png
+FOTO_DIA_03-02=Tomas_Aquino.png
+
+
 FOTO_DIA_05-02=santa_agueda.png
 FOTO_DIA_06-02=pablo_miki_y_compañeros.png
 FOTO_DIA_10-02=miercoles_de_ceniza.png
