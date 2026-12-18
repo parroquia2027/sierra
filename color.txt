@@ -12,6 +12,9 @@ FOTO_DIA_01-01=santa-maria-madre-de-dios.png.png
 FOTO_DIA_02-01=basilio_Magno_Gregorio_nacianceno.png
 FOTO_DIA_06-01=reyes.png
 FOTO_DIA_07-01=raimundo_de_peñafort.png
+FOTO_DIA_09-01=san_eulogio_de_cordoba.png
+
+
 
 FOTO_DIA_10-01=bautismo.png
 FOTO_DIA_20-01=San_Sebastian.png
