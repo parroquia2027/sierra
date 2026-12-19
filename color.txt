@@ -8,7 +8,7 @@ CONFIGURACION DE LA PAGINA
 # ========================================
 
 # ========================================
-FOTO_DIA_01-01=santa-Maria-madre-de-Dios.png.png
+FOTO_DIA_01-01=santa-Maria-madre-de-Dios.png
 FOTO_DIA_02-01=basilio_Magno_Gregorio_nacianceno.png
 FOTO_DIA_06-01=reyes.png
 FOTO_DIA_07-01=raimundo_de_peñafort.png
