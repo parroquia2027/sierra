@@ -506,7 +506,7 @@ SUBTITULO=Adviento III
 FOTO=0
 
 # CORONA: 0 no mostrar, 1 mostrar
-CORONA=1
+CORONA=0
 
 # VELAS: de 0 a 4
 VELAS=4
