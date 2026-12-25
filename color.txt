@@ -496,7 +496,7 @@ COLOR_DIA_31-12=3
 # TITULO Y SUBTITULO
 # ========================================
 TITULO= Parroquia Sierra(Prádena...)
-SUBTITULO=Adviento III
+#SUBTITULO=Adviento III
 
 # ========================================
 # FOTO Y DECORACIÓN
@@ -504,7 +504,7 @@ SUBTITULO=Adviento III
 FOTO=0
 
 # CORONA: FECHAS EN LAS QUE SE MUESTRA
-CORONA_DIAS=30-11,07-12,14-12,21-12,25-12
+CORONA_DIAS=30-11,07-12,14-12,21-12,22-12
 
 # VELAS: NÚMERO DE LLAMAS ENCENDIDAS POR FECHA
 VELAS_DIA_30-11=1
