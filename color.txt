@@ -5,6 +5,7 @@ CONFIGURACION DE LA PAGINA
 # ========================================
 # FOTOGRAFÍAS AUTOMÁTICAS POR FECHA
 # APARECEN AUTOMÁTICAMENTE EN SU DÍA.
+#PUEDES AÑADIR SIGUIENDO PATRÓN O INHABILITAR, PONIENDO #
 # ========================================
 
 # ========================================
@@ -100,6 +101,7 @@ FOTO_DIA_31-12=san_silvestre_I.png
 # 1=verde, 2=morado, 3=amarillo, 4=rojo, 5=rosa,6= Blanco
 # Cambia el número que quieras en cada fecha.
 # Formato: COLOR_DIA_DD-MM=número
+#ESPACIO CON V SIRVE PARA QUE LAS VÍSPERAS ANTERIORES TENGAN EL COMPORTAMIENTO DE LA FIESTA DEL DÍA SIGUIENTE
 # ========================================
 
 # ENERO
