@@ -47,7 +47,6 @@ FOTO_DIA_25-03=anunciacion.png
 FOTO_DIA_28-03=resucitado.png
 
 FOTO_DIA_04-04=divina_Misericordia.png
-
 FOTO_DIA_08-04=san_juan_bautista_de_la_salle.png
 FOTO_DIA_13-04=san_hermenegildo.png
 #FOTO_DIA_13-04=san_martin_I.png
