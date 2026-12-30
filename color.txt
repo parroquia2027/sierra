@@ -63,10 +63,12 @@ FOTO_DIA_01-05=san_jose_obrero.png
 FOTO_DIA_03-05=san-felipe-y-santiago.png
 FOTO_DIA_09-05=ascension.png
 FOTO_DIA_10-05=san_juan_de_avila.png
+FOTO_DIA_12-05=san_pancracio.png
 FOTO_DIA_13-05=virgen-de-fatima.png
 FOTO_DIA_14-05=san-matias.png
 FOTO_DIA_15-05=san_isidro_labrador.png
 FOTO_DIA_16-05=pentecostes.png
+
 FOTO_DIA_11-06=san-bernabe.png
 FOTO_DIA_24-06=san-juan-bautista.png
 FOTO_DIA_29-06=san-pedro-y-san-pablo.png
