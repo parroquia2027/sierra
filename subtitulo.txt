@@ -357,10 +357,10 @@
 22/12=Adviento IV prep Navidad VI
 23/12=Adviento IV prep Navidad VII
 24/12=Adviento IV prep Navidad VIII
-25/12=Navidad octava I
-26/12=Navidad octava II
-27/12=Navidad octava III
-28/12=Navidad octava IV
-29/12=Navidad octava V
-30/12=Navidad octava VI
-31/12=Navidad octava VII
+25/12=octava de Navidad(I)
+26/12=octava de Navidad(II)
+27/12=octava de Navidad(III)
+28/12=octava de Navidad(IV)
+29/12=octava de Navidad(V)
+30/12=octava de Navidad(VI)
+31/12=octava de Navidad(VII)
